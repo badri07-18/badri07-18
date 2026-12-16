@@ -125,6 +125,14 @@ An AI-powered placement preparation and career intelligence platform.
 
 </div>
 
+<h2 align="center">🏆 GitHub Achievements</h2>
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=badri07-18&theme=algolia&no-frame=true&no-bg=true&margin-w=10&row=1" width="100%" />
+
+</div>
+
 
 ---
 
