@@ -1,49 +1,43 @@
 
-<!-- ====================================================== -->
-<!-- BADRI S U | MIDNIGHT ELECTRIC BLUE DEVELOPER DASHBOARD -->
-<!-- ====================================================== -->
+<!-- =================================================== -->
+<!-- BADRI S U | MIDNIGHT BLUE DEVELOPER PORTFOLIO -->
+<!-- =================================================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:050B1D,40:102A65,75:1769FF,100:71D9FF&text=BADRI%20S%20U&fontColor=FFFFFF&fontSize=65&fontAlignY=45&animation=twinkling&stroke=71D9FF&strokeWidth=2" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:080D20,50:102A65,100:1769FF&text=BADRI%20S%20U&fontColor=FFFFFF&fontSize=65&fontAlignY=55&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=21&duration=2500&pause=800&color=71D9FF&center=true&vCenter=true&width=750&lines=COMPUTER+SCIENCE+STUDENT;ASPIRING+SOFTWARE+ENGINEER;WEB+DEVELOPER+%7C+PYTHON+DEVELOPER;CODE.+CREATE.+INNOVATE." />
+<h3>Computer Science Student | Aspiring Software Engineer</h3>
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=71D9FF&center=true&vCenter=true&width=650&lines=Software+Development;Web+Development;Python+Programming;Building+Ideas+Into+Reality" />
 
-<img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20DEVELOPMENT-1769FF?style=for-the-badge&labelColor=080D20" />
-<img src="https://img.shields.io/badge/STATUS-ALWAYS%20LEARNING-71D9FF?style=for-the-badge&labelColor=080D20" />
-
-<br/><br/>
-
-<a href="https://github.com/badri07-18">
-<img src="https://img.shields.io/badge/GitHub-Badri%20S%20U-101B38?style=for-the-badge&logo=github&logoColor=71D9FF" />
-</a>
+<img src="https://img.shields.io/badge/FOCUS-Software%20Development-1769FF?style=for-the-badge&labelColor=080D20" />
+<img src="https://img.shields.io/badge/ALWAYS-Learning%20%26%20Building-71D9FF?style=for-the-badge&labelColor=080D20" />
 
 </div>
 
 ---
 
-# ◈ 01. DEVELOPER OVERVIEW
+# ◈ 01 | ABOUT ME
 
-<img align="right" width="200" src="https://github-readme-stats.vercel.app/api?username=badri07-18&show_icons=true&hide_border=true&bg_color=080D20&title_color=71D9FF&icon_color=1769FF&text_color=FFFFFF&hide_title=true&hide_rank=true" />
+<img align="right" width="190" src="https://github-readme-stats.vercel.app/api?username=badri07-18&show_icons=true&hide_border=true&bg_color=080D20&title_color=71D9FF&icon_color=1769FF&text_color=FFFFFF&hide_title=true&hide_rank=true" />
 
-### Hello, I'm Badri! 👋
+Hello! I'm **Badri S U**, a second-year Computer Science and Engineering student at KPRIET.
 
-I'm a second-year Computer Science and Engineering student at KPRIET, passionate about coding, software development and building practical applications.
+I am passionate about programming, software development and exploring new technologies. I enjoy creating projects and continuously improving my technical skills.
 
 - 🎓 B.E. Computer Science and Engineering
-- 💻 Interested in Software Engineering
-- 🌐 Exploring Web Development
-- 🐍 Learning and building with Python
-- 🚀 Improving my development skills through projects
-- 🎯 Goal: Become a Software Engineer
+- 💻 Aspiring Software Engineer
+- 🌐 Interested in Web Development
+- 🐍 Learning Python and Java
+- 🚀 Building practical development projects
+- 📍 Salem, Tamil Nadu, India
 
 <br clear="right"/>
 
 ---
 
-# ◈ 02. DEVELOPER DASHBOARD
+# ◈ 02 | DEVELOPER DASHBOARD
 
 <div align="center">
 
@@ -53,9 +47,9 @@ I'm a second-year Computer Science and Engineering student at KPRIET, passionate
 
 ### 🎓 EDUCATION
 
-**B.E. CSE**
+**KPRIET**
 
-KPRIET
+B.E. Computer Science
 
 Second Year
 
@@ -66,9 +60,7 @@ Second Year
 
 **Software Engineer**
 
-Building skills
-
-One project at a time
+Learning and building
 
 </td>
 </tr>
@@ -79,14 +71,12 @@ One project at a time
 
 **Web Development**
 
-Frontend & React
-
-Python Projects
+Python Programming
 
 </td>
 <td align="center" width="50%">
 
-### 📍 LOCATION
+### 🌎 LOCATION
 
 **Salem**
 
@@ -100,23 +90,23 @@ Tamil Nadu, India
 
 ---
 
-# ◈ 03. TECHNOLOGY ARSENAL
+# ◈ 03 | TECHNOLOGY ARSENAL
 
 <div align="center">
 
-### PROGRAMMING LANGUAGES
+### Programming Languages
 
 <img src="https://skillicons.dev/icons?i=c,python,java,js&theme=dark" />
 
-### FRONTEND DEVELOPMENT
+### Frontend Development
 
 <img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" />
 
-### BACKEND & DEVELOPMENT TOOLS
+### Backend & Tools
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,git,github,vscode&theme=dark" />
 
-### DATA ANALYTICS & VISUALIZATION
+### Data Analytics
 
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
@@ -128,30 +118,30 @@ Tamil Nadu, India
 
 ---
 
-# ◈ 04. PROJECT COMMAND CENTER
+# ◈ 04 | PROJECT COMMAND CENTER
 
 <div align="center">
 
 ### 💻 LAPTOP WEBSITE
 
 <a href="https://github.com/badri07-18/laptop-website-">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=badri07-18&repo=laptop-website-&theme=tokyonight&hide_border=true&bg_color=080D20&title_color=71D9FF&icon_color=1769FF&text_color=FFFFFF" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=badri07-18&repo=laptop-website-&theme=tokyonight&hide_border=true&bg_color=080D20&title_color=71D9FF&icon_color=1769FF" />
 </a>
 
-A laptop website project developed to practise web development and frontend skills.
+A laptop website developed as part of my web development practice.
 
 ---
 
 ### 🌐 REACTTAGRAM
 
 <a href="https://github.com/badri07-18/Reacttagram_CodeAlpha">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=badri07-18&repo=Reacttagram_CodeAlpha&theme=tokyonight&hide_border=true&bg_color=080D20&title_color=71D9FF&icon_color=1769FF&text_color=FFFFFF" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=badri07-18&repo=Reacttagram_CodeAlpha&theme=tokyonight&hide_border=true&bg_color=080D20&title_color=71D9FF&icon_color=1769FF" />
 </a>
 
-A mini social media application developed using React during my CodeAlpha internship.
+A mini social media application built using React during my CodeAlpha internship.
 
 <a href="https://luxury-peony-5571f6.netlify.app/">
-<img src="https://img.shields.io/badge/🚀_LIVE_DEMO-1769FF?style=for-the-badge&labelColor=080D20" />
+<img src="https://img.shields.io/badge/VIEW_LIVE_DEMO-1769FF?style=for-the-badge&labelColor=080D20" />
 </a>
 
 ---
@@ -159,69 +149,65 @@ A mini social media application developed using React during my CodeAlpha intern
 ### 🐍 PYTHON INTERACTIVE CALCULATOR
 
 <a href="https://github.com/badri07-18/Python-Interactive-Calculator">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=badri07-18&repo=Python-Interactive-Calculator&theme=tokyonight&hide_border=true&bg_color=080D20&title_color=71D9FF&icon_color=1769FF&text_color=FFFFFF" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=badri07-18&repo=Python-Interactive-Calculator&theme=tokyonight&hide_border=true&bg_color=080D20&title_color=71D9FF&icon_color=1769FF" />
 </a>
 
-A Python application featuring arithmetic calculations and unit conversions.
+A Python calculator with arithmetic operations and unit conversions.
 
 ---
 
 ### 🤖 CAREER NOVA AI
 
-<img src="https://img.shields.io/badge/PROJECT-CAREER%20NOVA%20AI-1769FF?style=for-the-badge&labelColor=080D20" />
+<img src="https://img.shields.io/badge/PROJECT-CAREER%20NOVA%20AI-1769FF?style=for-the-badge" />
 
-An AI-powered career and placement preparation platform built using HTML, designed to support students in their career preparation journey.
+An AI-powered career and placement preparation platform built using HTML.
 
 </div>
 
 ---
 
-# ◈ 05. INTERNSHIP EXPERIENCE
+# ◈ 05 | INTERNSHIP EXPERIENCE
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/CODEALPHA-INTERNSHIP-1769FF?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/CODEALPHA-INTERNSHIP-1769FF?style=for-the-badge&logo=github" />
 
 ### Web Development / Full Stack Development
 
-- Developed practical web development projects.
-- Created a laptop website.
-- Built a mini social application using React.
-- Practised frontend development and deployment.
-- Improved practical programming skills.
+- Developed a laptop website.
+- Created a mini social application using React.
+- Practised frontend development.
+- Worked on practical development tasks.
+- Improved coding and project-building skills.
 
 </div>
 
 ---
 
-# ◈ 06. CERTIFICATIONS
-
-<div align="center">
+# ◈ 06 | CERTIFICATIONS
 
 | Certification | Platform |
-|:---|:---|
+|---|---|
 | Threat Landscape 3.0 | Fortinet |
 | Technical Introduction to Cybersecurity | Fortinet |
 | Getting Started in Cybersecurity 3.0 | Fortinet |
 | Introduction to AI | Simplilearn |
 
-</div>
-
 ---
 
-# ◈ 07. GITHUB ANALYTICS CENTER
+# ◈ 07 | GITHUB ANALYTICS
 
 <div align="center">
 
-### 📊 GITHUB PERFORMANCE
+### GitHub Statistics
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=badri07-18&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=080D20&title_color=71D9FF&icon_color=1769FF&text_color=FFFFFF" />
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=badri07-18&show_icons=true&include_all_commits=true&hide_border=true&bg_color=080D20&title_color=71D9FF&icon_color=1769FF&text_color=FFFFFF" />
 
-### 💻 MOST USED LANGUAGES
+### Most Used Languages
 
 <img width="75%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=badri07-18&layout=compact&hide_border=true&bg_color=080D20&title_color=71D9FF&text_color=FFFFFF" />
 
-### 🔥 CONTRIBUTION STREAK
+### Contribution Streak
 
 <img width="100%" src="https://streak-stats.demolab.com?user=badri07-18&theme=transparent&hide_border=true&background=080D20&ring=1769FF&fire=71D9FF&currStreakLabel=71D9FF&sideLabels=71D9FF&dates=A9D6FF" />
 
@@ -229,7 +215,7 @@ An AI-powered career and placement preparation platform built using HTML, design
 
 ---
 
-# ◈ 08. CONTRIBUTION ACTIVITY
+# ◈ 08 | CONTRIBUTION ACTIVITY
 
 <div align="center">
 
@@ -239,17 +225,23 @@ An AI-powered career and placement preparation platform built using HTML, design
 
 ---
 
-# ◈ 09. ACHIEVEMENT CENTER
+# ◈ 09 | GITHUB ACHIEVEMENTS
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=badri07-18&theme=algolia&no-frame=true&no-bg=true&margin-w=10&column=4" />
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=badri07-18&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=4" />
+
+<br/><br/>
+
+<a href="https://github.com/badri07-18?tab=achievements">
+<img src="https://img.shields.io/badge/VIEW_GITHUB_ACHIEVEMENTS-1769FF?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 </div>
 
 ---
 
-# ◈ 10. CONNECT WITH ME
+# ◈ 10 | CONNECT WITH ME
 
 <div align="center">
 
@@ -257,7 +249,7 @@ An AI-powered career and placement preparation platform built using HTML, design
 <img src="https://img.shields.io/badge/GITHUB-080D20?style=for-the-badge&logo=github&logoColor=71D9FF" />
 </a>
 
-<a href="YOUR_LINKEDIN_PROFILE_URL">
+<a href="https://www.linkedin.com/in/badri-s-u-7a87a7380/">
 <img src="https://img.shields.io/badge/LINKEDIN-080D20?style=for-the-badge&logo=linkedin&logoColor=71D9FF" />
 </a>
 
@@ -273,10 +265,10 @@ An AI-powered career and placement preparation platform built using HTML, design
 
 <br/><br/>
 
-### "Turning ideas into code, and code into reality."
+### CODE • CREATE • INNOVATE
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050B1D,40:102A65,75:1769FF,100:71D9FF&height=130&section=footer" />
+**Turning ideas into code, and code into reality.**
 
-**THANK YOU FOR VISITING MY PROFILE!**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080D20,50:102A65,100:1769FF&height=120&section=footer" />
 
 </div>
