@@ -9,23 +9,85 @@
 
 ---
 
-## 👨‍💻 About Me
+
+<h2 align="center">✨ ABOUT ME ✨</h2>
 
 <div align="center">
 
-🎓 Second Year Computer Science Engineering Student at KPRIET
-
-💻 Aspiring Software Engineer
-
-🚀 Interested in Software Development and Artificial Intelligence
-
-🌱 Currently improving my programming and development skills
-
-📍 Salem, Tamil Nadu, India
-
-⚡ Believe in learning, building, and growing every day!
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=4776E6&center=true&vCenter=true&width=600&lines=Hey!+I'm+Badri+S+U+%F0%9F%91%8B;A+Developer+in+Progress+%F0%9F%92%BB;Turning+Ideas+Into+Code+%E2%9A%A1" />
 
 </div>
+
+<p align="center">
+  <b>Computer Science Student | Aspiring Software Engineer</b>
+</p>
+
+<p align="center">
+  I enjoy exploring technology, writing code, and creating projects that solve real-world problems.
+  I'm constantly learning new skills and improving my development journey, one project at a time.
+</p>
+
+<table align="center">
+<tr>
+<td align="center" width="50%">
+
+🌐 **CURRENTLY EXPLORING**
+
+Web Development & AI
+
+</td>
+<td align="center" width="50%">
+
+🎯 **MY GOAL**
+
+Become a Software Engineer
+
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+
+🎓 **EDUCATION**
+
+B.E. Computer Science
+
+KPRIET | Year II
+
+</td>
+<td align="center" width="50%">
+
+📍 **LOCATION**
+
+Salem, Tamil Nadu, India
+
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+
+💡 **INTERESTS**
+
+Programming & Building Projects
+
+</td>
+<td align="center" width="50%">
+
+⚡ **MY MINDSET**
+
+Learn • Build • Improve
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Always-Learning-4776E6?style=flat-square"/>
+<img src="https://img.shields.io/badge/Passion-Development-8E54E9?style=flat-square"/>
+<img src="https://img.shields.io/badge/Focus-Innovation-00A6A6?style=flat-square"/>
+
+</div>
+
 
 ## 🤝 Connect With Me
 
