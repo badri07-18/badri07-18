@@ -1,192 +1,182 @@
 
-<!-- ============================================== -->
-<!-- BADRI S U | COLORFUL DEVELOPER PORTFOLIO -->
-<!-- ============================================== -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:123B78,40:1769FF,75:42B7FF,100:8AD8FF&text=BADRI%20S%20U&fontColor=FFFFFF&fontSize=65&fontAlignY=55" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:123B78,50:1769FF,100:71D9FF&height=180&section=header&text=BADRI%20S%20U&fontSize=48&fontColor=fff&animation=fadeIn&fontAlignY=32&desc=Aspiring%20Software%20Engineer&descAlignY=55&descSize=18" width="100%"/>
 
-<h2>Computer Science Student | Aspiring Software Engineer</h2>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=1769FF&center=true&vCenter=true&width=650&lines=Software+Development;Web+Development;Python+Programming;Building+Ideas+Into+Reality" />
-
-<img src="https://img.shields.io/badge/FOCUS-Software%20Development-1769FF?style=for-the-badge" />
-<img src="https://img.shields.io/badge/STATUS-Always%20Learning-00A6D6?style=for-the-badge" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hi+there!+I'm+Badri+S+U+%F0%9F%91%8B;Computer+Science+Engineering+Student;Aspiring+Software+Engineer;Building+things+on+the+internet" alt="Typing SVG"/>
 
 </div>
 
 ---
 
-# 💠 ABOUT ME
+## ⌨️ About Me
 
-<img align="right" width="175" src="https://github-readme-stats.vercel.app/api?username=badri07-18&show_icons=true&hide_border=true&bg_color=EAF4FF&title_color=1769FF&icon_color=00A6D6&text_color=183153&hide_title=true&hide_rank=true" />
+<p align="center">
+  <b>Computer Science Student | Web Developer | Python Developer</b>
+</p>
 
-Hello! I'm **Badri S U**, a second-year Computer Science and Engineering student at KPRIET.
+I'm **Badri S U**, a second-year B.E. Computer Science and Engineering student at **KPRIET**.
 
-I am passionate about programming, software development and exploring new technologies. I enjoy creating projects and continuously improving my technical skills.
+I'm passionate about coding, software development and exploring new technologies. I enjoy building practical projects and improving my technical skills.
 
-- 🎓 B.E. Computer Science and Engineering
-- 💻 Aspiring Software Engineer
-- 🌐 Interested in Web Development
-- 🐍 Learning Python and Java
-- 🚀 Building practical projects
-- 📍 Salem, Tamil Nadu, India
-
-<br clear="right"/>
-
----
-
-# 🌈 DEVELOPER DASHBOARD
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="50%" bgcolor="#EAF4FF">
-
-### 🎓 EDUCATION
-
-**KPRIET**
-
-B.E. Computer Science
-
-Second Year
-
-</td>
-<td align="center" width="50%" bgcolor="#E5F9FF">
-
-### 🎯 CAREER GOAL
-
-**Software Engineer**
-
-Learning and building
-
-</td>
-</tr>
-<tr>
-<td align="center" width="50%" bgcolor="#E5F2FF">
-
-### 💻 DEVELOPMENT
-
-**Web Development**
-
-Python Programming
-
-</td>
-<td align="center" width="50%" bgcolor="#E9F7FF">
-
-### 🌍 LOCATION
-
-**Salem**
-
-Tamil Nadu, India
-
-</td>
-</tr>
-</table>
-
-</div>
+- 🎓 Pursuing B.E. Computer Science and Engineering (2025–2029).
+- 💻 Aspiring Software Engineer.
+- 🌱 Learning and exploring new technologies.
+- 🌐 Interested in Web Development and Python Programming.
+- 🚀 Building projects and gaining practical experience.
+- 📍 Salem, Tamil Nadu, India.
 
 ---
 
-# ⚡ TECHNOLOGY ARSENAL
+## 🤝 Connect With Me
 
-<div align="center">
+<p align="center">
 
-### 💻 Programming Languages
+<a href="https://github.com/badri07-18">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-<img src="https://skillicons.dev/icons?i=c,python,java,js&theme=light" />
+<a href="https://www.linkedin.com/in/badri-s-u-7a87a7380/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-### 🌐 Frontend Development
-
-<img src="https://skillicons.dev/icons?i=html,css,react&theme=light" />
-
-### ⚙️ Backend & Development Tools
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,git,github,vscode&theme=light" />
-
-### 📊 Data Analytics
-
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-
-</div>
+</p>
 
 ---
 
-# 🚀 PROJECT COMMAND CENTER
+## 🧑‍💻 Developer Dashboard
 
-<div align="center">
+| Category | Details |
+|:---|:---|
+| 🎓 Education | B.E. Computer Science and Engineering |
+| 🏫 College | KPRIET |
+| 📚 Year | Second Year |
+| 🎯 Career Goal | Software Engineer |
+| 💼 Internship | CodeAlpha |
+| 🌱 Currently Learning | Programming and Web Development |
+| 📍 Location | Salem, Tamil Nadu, India |
+| ⚡ Interests | Coding, Software Development, Technology |
 
-### 💻 LAPTOP WEBSITE
+---
+
+## 🛠 Tech Stack
+
+<p align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=c,python,java,js&perline=8&theme=light"/>
+
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,react&perline=8&theme=light"/>
+
+### Backend & Tools
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,git,github,vscode&perline=8&theme=light"/>
+
+### Data Analytics & Visualization
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=badri07-18&show_icons=true&theme=default&bg_color=EAF4FF&hide_border=true&title_color=1769FF&text_color=183153&icon_color=00A6D6"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=badri07-18&layout=compact&theme=default&bg_color=E5F9FF&hide_border=true&title_color=1769FF&text_color=183153"/>
+
+</p>
+
+---
+
+## 💡 Top Languages
+
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=badri07-18&layout=donut&theme=default&bg_color=EAF4FF&hide_border=true&title_color=1769FF&text_color=183153"/>
+
+</p>
+
+---
+
+## 🔥 Contribution Streak
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=badri07-18&theme=default&hide_border=true&background=EAF4FF&ring=1769FF&fire=00A6D6&currStreakLabel=1769FF&sideLabels=1769FF&dates=42658A" width="65%"/>
+
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 💻 1. Laptop Website
 
 <a href="https://github.com/badri07-18/laptop-website-">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=badri07-18&repo=laptop-website-&theme=default&bg_color=EAF4FF&title_color=1769FF&icon_color=00A6D6&text_color=183153&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=badri07-18&repo=laptop-website-&theme=default&bg_color=EAF4FF&title_color=1769FF&hide_border=true"/>
 </a>
 
 A laptop website developed as part of my web development practice.
 
----
-
-### 🌐 REACTTAGRAM
+### 🌐 2. Reacttagram
 
 <a href="https://github.com/badri07-18/Reacttagram_CodeAlpha">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=badri07-18&repo=Reacttagram_CodeAlpha&theme=default&bg_color=E5F9FF&title_color=1769FF&icon_color=00A6D6&text_color=183153&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=badri07-18&repo=Reacttagram_CodeAlpha&theme=default&bg_color=E5F9FF&title_color=1769FF&hide_border=true"/>
 </a>
 
 A mini social media application built using React during my CodeAlpha internship.
 
-<a href="https://luxury-peony-5571f6.netlify.app/">
-<img src="https://img.shields.io/badge/VIEW_LIVE_DEMO-1769FF?style=for-the-badge" />
-</a>
+**Live Demo:** https://luxury-peony-5571f6.netlify.app/
 
----
-
-### 🐍 PYTHON INTERACTIVE CALCULATOR
+### 🐍 3. Python Interactive Calculator
 
 <a href="https://github.com/badri07-18/Python-Interactive-Calculator">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=badri07-18&repo=Python-Interactive-Calculator&theme=default&bg_color=EAF4FF&title_color=1769FF&icon_color=00A6D6&text_color=183153&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=badri07-18&repo=Python-Interactive-Calculator&theme=default&bg_color=EAF4FF&title_color=1769FF&hide_border=true"/>
 </a>
 
-A Python calculator with arithmetic operations and unit conversions.
+A Python calculator supporting arithmetic operations and unit conversions.
+
+### 🌦️ 4. Python Weather App
+
+<a href="https://github.com/badri07-18/Task-5-Weather-App-with-Live-OpenWeather-API">
+<img src="https://img.shields.io/badge/PYTHON-WEATHER%20APPLICATION-1769FF?style=for-the-badge&logo=python&logoColor=white"/>
+</a>
+
+A Python weather application using the OpenWeather API to retrieve weather information such as temperature, humidity, wind speed, weather conditions and a five-day forecast. Built using Python, Requests and JSON with environment-based API key management.
+
+### 🤖 5. Career Nova AI
+
+An AI-powered career and placement preparation platform built using HTML, designed to support students in career preparation.
 
 ---
 
-### 🤖 CAREER NOVA AI
+## 💼 Internship Experience
 
-<img src="https://img.shields.io/badge/PROJECT-CAREER%20NOVA%20AI-1769FF?style=for-the-badge" />
+<p align="center">
+<img src="https://img.shields.io/badge/CODEALPHA-INTERNSHIP-1769FF?style=for-the-badge&logo=github&logoColor=white"/>
+</p>
 
-An AI-powered career and placement preparation platform built using HTML.
-
-</div>
-
----
-
-# 💼 INTERNSHIP EXPERIENCE
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/CODEALPHA-INTERNSHIP-1769FF?style=for-the-badge&logo=github" />
-
-### Web Development / Full Stack Development
+**Web Development / Full Stack Development**
 
 - Developed a laptop website.
-- Created a mini social application using React.
+- Built a mini social media application using React.
 - Practised frontend development.
-- Worked on practical development tasks.
-- Improved coding and project-building skills.
-
-</div>
+- Gained practical project development experience.
 
 ---
 
-# 📜 CERTIFICATIONS
-
-<div align="center">
+## 📜 Certifications
 
 | Certification | Platform |
 |:---|:---|
@@ -195,58 +185,24 @@ An AI-powered career and placement preparation platform built using HTML.
 | Getting Started in Cybersecurity 3.0 | Fortinet |
 | Introduction to AI | Simplilearn |
 
-</div>
-
 ---
 
-# 📊 GITHUB ANALYTICS
+## 👀 Profile Visitors
 
-<div align="center">
+<p align="center">
 
-### 💙 GitHub Statistics
+<img src="https://komarev.com/ghpvc/?username=badri07-18&label=PROFILE%20VISITORS&color=1769FF&style=for-the-badge"/>
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=badri07-18&show_icons=true&include_all_commits=true&hide_border=true&bg_color=EAF4FF&title_color=1769FF&icon_color=00A6D6&text_color=183153" />
-
-### 💻 Most Used Languages
-
-<img width="75%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=badri07-18&layout=compact&hide_border=true&bg_color=E5F9FF&title_color=1769FF&text_color=183153" />
-
-### 🔥 Contribution Streak
-
-<img width="100%" src="https://streak-stats.demolab.com?user=badri07-18&theme=default&hide_border=true&background=EAF4FF&ring=1769FF&fire=00A6D6&currStreakLabel=1769FF&sideLabels=1769FF&dates=42658A" />
-
-</div>
-
----
-
-# 🌐 CONNECT WITH ME
-
-<div align="center">
-
-<a href="https://github.com/badri07-18">
-<img src="https://img.shields.io/badge/GITHUB-1769FF?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://www.linkedin.com/in/badri-s-u-7a87a7380/">
-<img src="https://img.shields.io/badge/LINKEDIN-00A6D6?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-</div>
+</p>
 
 ---
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=badri07-18&label=PROFILE%20VISITORS&color=1769FF&style=for-the-badge" />
+### 💙 Thanks for visiting my profile!
 
-<br/><br/>
+**Code • Create • Innovate**
 
-### 💙 CODE • CREATE • INNOVATE
-
-**Turning ideas into code, and code into reality.**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:123B78,40:1769FF,75:42B7FF,100:8AD8FF&height=130&section=footer" />
-
-**THANK YOU FOR VISITING MY PROFILE!**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:123B78,50:1769FF,100:71D9FF&height=110&section=footer" width="100%"/>
 
 </div>
