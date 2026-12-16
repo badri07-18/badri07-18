@@ -33,6 +33,99 @@
 
 </div>
 
+<h2 align="center">🚀 Featured Projects</h2>
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">💻 Laptop Website</h3>
+
+<p align="center">
+A responsive laptop website built using web technologies.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+</p>
+
+<p align="center">
+<a href="https://github.com/badri07-18/laptop-website-">
+<img src="https://img.shields.io/badge/View_Project-8A2BE2?style=for-the-badge&logo=github"/>
+</a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">📱 Reacttagram</h3>
+
+<p align="center">
+A mini social media application developed using React.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+</p>
+
+<p align="center">
+<a href="https://github.com/badri07-18/Reacttagram_CodeAlpha">
+<img src="https://img.shields.io/badge/View_Project-8A2BE2?style=for-the-badge&logo=github"/>
+</a>
+</p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🐍 Python Calculator</h3>
+
+<p align="center">
+Interactive calculator with arithmetic and unit conversions.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+</p>
+
+<p align="center">
+<a href="https://github.com/badri07-18/Python-Interactive-Calculator">
+<img src="https://img.shields.io/badge/View_Project-8A2BE2?style=for-the-badge&logo=github"/>
+</a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">✨ Career Nova AI</h3>
+
+<p align="center">
+An AI-powered placement preparation and career intelligence platform.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI-FF69B4?style=for-the-badge"/>
+</p>
+
+<p align="center">
+<a href="YOUR_CAREER_NOVA_REPOSITORY_URL">
+<img src="https://img.shields.io/badge/View_Project-8A2BE2?style=for-the-badge&logo=github"/>
+</a>
+</p>
+
+</td>
+</tr>
+</table>
+
+</div>
+
+
 ---
 
 ## 📊 GitHub Statistics
